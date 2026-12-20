@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Fantasy.Api/Fantasy.Api.csproj" />
+    <Project Path="src/Fantasy.Shared/Fantasy.Shared.csproj" />
+  </Folder>
+</Solution>
