@@ -1,0 +1,11 @@
+global using Fantasy.Api.Common.Auth;
+global using Fantasy.Api.Common.Data;
+global using Fantasy.Api.Common.Endpoints;
+global using Fantasy.Api.Common.Realtime;
+global using Fantasy.Api.Common.Storage;
+global using Fantasy.Shared.DTOs;
+global using Fantasy.Shared.Entities;
+global using Fantasy.Shared.Enums;
+global using Microsoft.AspNetCore.Identity;
+global using Microsoft.EntityFrameworkCore;
+global using System.Security.Claims;

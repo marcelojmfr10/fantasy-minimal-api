@@ -3,4 +3,7 @@
     <Project Path="src/Fantasy.Api/Fantasy.Api.csproj" />
     <Project Path="src/Fantasy.Shared/Fantasy.Shared.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Fantasy.Api.Tests/Fantasy.Api.Tests.csproj" />
+  </Folder>
 </Solution>
